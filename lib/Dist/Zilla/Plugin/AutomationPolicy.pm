@@ -19,6 +19,8 @@ use experimental qw( postderef signatures );
 
 our $VERSION = 'v0.1.2';
 
+# RECOMMEND PREREQ: Dist::AutomationPolicy v0.2.3
+
 =begin :prelude
 
 =for stopwords LLMs
@@ -30,7 +32,7 @@ our $VERSION = 'v0.1.2';
 In the F<dist.ini>:
 
     [AutomationPolicy]
-    -version    = v0.2.2
+    -version    = v0.2.3
     description = The automation policy for Foo-Bar-Baz
     template    = human_supervised
     models      = claude-opus-4-7

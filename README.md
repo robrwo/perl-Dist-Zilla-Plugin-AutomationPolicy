@@ -8,7 +8,7 @@ In the `dist.ini`:
 
 ```
 [AutomationPolicy]
--version    = v0.2.2
+-version    = v0.2.3
 description = The automation policy for Foo-Bar-Baz
 template    = human_supervised
 models      = claude-opus-4-7
@@ -25,7 +25,10 @@ will accept.
 
 # RECENT CHANGES
 
+Changes for version v0.1.2 (2026-12-23)
 
+- Security
+    - Updated recommended minimum version of Dist::AutomationPolicy.
 
 See the `Changes` file for more details.
 
